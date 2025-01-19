@@ -14,13 +14,50 @@ Example: Bearer (copy secret key)
 ## Requests and Responses of the Stripe API
 What are the requests you can use, what can you expectas the response.
 
+###Response Codes
+`200: OK` if parameters are valid.
+`400: Bad Request `if the parameters aren't valid.
+
 ##Funcitonality of the Stripe API (why did I want to connect to it in the first place?)
 AS a developer using the Stripe API, you can ( see Stripe API documentation).
 - check balance on a credit card (that is being charged) -> explain at least one functionality
 
 ###Balance (check this in postman)
 You can use the balance request to find out what the available amount is on a credit card.
-Possible operation: `GET`
-Endpoint for this operation: `{{baseUrl}}/v1/balance`
+Possible operation: `GET` (from Postman)
+Endpoint for this operation: `{{baseUrl}}/v1/balance` (from Postman)
+
+Responses will return standard code. (from Postman)
+Response Code `200: OK`
+
+
+`{`
+  `"object": "balance",`
+  `"available": [`
+    `{`
+      `"amount": 0,`
+      `"currency": "mxn",`
+      `"source_types": {`
+        `"card": 0`
+      `}`
+    `}`
+  `],`
+  `"livemode": false,`
+  `"pending": [`
+    `{`
+      `"amount": 0,`
+      `"currency": "mxn",`
+      `"source_types": {`
+        `"card": 0`
+      `}`
+    `}`
+  `]`
+`}`
+
+####Parameters
+parameter1 - This is when you should use it.
+Parameter - Data Type - Required - Description (prefixed values, etc.)
+
+
 
 

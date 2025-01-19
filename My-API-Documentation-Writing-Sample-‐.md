@@ -20,7 +20,7 @@ AS a developer using the Stripe API, you can ( see Stripe API documentation).
 
 ###Balance (check this in postman)
 You can use the balance request to find out what the available amount is on a credit card.
-Possible operation: GET
+Possible operation: `GET`
 Endpoint for this operation: `{{baseUrl}}/v1/balance`
 
 

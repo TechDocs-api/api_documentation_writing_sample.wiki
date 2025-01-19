@@ -4,7 +4,7 @@ This is the technical writing portfolio of TechDocs-api.
 ##Introduction
   -> What is Stripe, What's this API all about, Use this API for...finance management of online-stored products...
 ## How to Connect to the Stripe API
-...To connect to the Stripe API, go to https://api.strip.com. You also need to register for an account on stripe.com to be able to get full access.
+...To connect to the Stripe API, go to the base URL https://api.strip.com. You also need to register for an account on stripe.com to be able to get full access.
 ## How to Authenticate to the Stripe API
 ....API secret key...
 Stripe API supports the following types of authentication: ...
@@ -17,5 +17,10 @@ What are the requests you can use, what can you expectas the response.
 ##Funcitonality of the Stripe API (why did I want to connect to it in the first place?)
 AS a developer using the Stripe API, you can ( see Stripe API documentation).
 - check balance on a credit card (that is being charged) -> explain at least one functionality
+
+###Balance (check this in postman)
+You can use the balance request to find out what the available amount is on a credit card.
+Possible operation: GET
+Endpoint for this operation: `{{baseUrl}}/v1/balance`
 
 

@@ -1,0 +1,9 @@
+API key: 6c154d57c6fc459c13ca3d1ac62a81e3
+
+Mytravelapp
+ID:
+JPhxrXNL7MJkmRLEj97AD
+Secret:
+qwgXOGQEfC8hijqFuCkc8A6jtviG15jugF9PWFo5
+Namespace:
+localhost
